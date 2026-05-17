@@ -1,0 +1,7 @@
+C:\Users\vitov\source\repos\PrudenceCollege\bin\Debug\PrudenceCollege.exe.config
+C:\Users\vitov\source\repos\PrudenceCollege\bin\Debug\PrudenceCollege.exe
+C:\Users\vitov\source\repos\PrudenceCollege\bin\Debug\PrudenceCollege.pdb
+C:\Users\vitov\source\repos\PrudenceCollege\obj\Debug\PrudenceCollege.csproj.AssemblyReference.cache
+C:\Users\vitov\source\repos\PrudenceCollege\obj\Debug\PrudenceCollege.csproj.CoreCompileInputs.cache
+C:\Users\vitov\source\repos\PrudenceCollege\obj\Debug\PrudenceCollege.exe
+C:\Users\vitov\source\repos\PrudenceCollege\obj\Debug\PrudenceCollege.pdb
